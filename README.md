@@ -11,6 +11,10 @@
 
 Sriphochanart W, Krusong W, Samuela N, Somboon P, Sirisomboon P, Onmankhong J, Pornpukdeewattana S, Charoenrat T. "Enhancing small-scale acetification processes using adsorbed Acetobacter pasteurianus UMCC 2951 on κ-carrageenan-coated luffa sponge". *PeerJ* 12:e17650 (2024). DOI: [10.7717/peerj.17650](https://doi.org/10.7717/peerj.17650). Europe PMC: [PMC11216191](https://europepmc.org/article/PMC/PMC11216191).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 Table 1, "Values of LS parameters important for its use as an adsorbent in semi-continuous acetification", lists Weight 1.68 ± 0.06 g, True density 0.82 ± 0.02 g/cm³, Bulk density (2.48 ± 0.05)×10⁻² g/cm³, Porosity 54.55 ± 3.44 % and Specific surface area 4.24 ± 0.17 m²/g. Its footnote (Table 1 Notes) says: "Values are the average ± standard deviation (SD) measured from twelve pieces of LS."
@@ -176,7 +180,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This work was supported by the King Mongkut’s Institute of Technology Ladkrabang Research fund (KREF116101 and KRF046008). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
